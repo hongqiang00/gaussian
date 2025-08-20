@@ -1,0 +1,84 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+.python-version
+env/
+venv/
+ENV/
+.venv/
+venv*/
+env*/
+*.egg-info/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints
+*.ipynb
+
+# Logs
+logs/
+*.log
+tensorboard/
+wandb/
+
+# Data and Results
+data/
+gauss_data/
+dataset/
+datasets/
+input/
+output/
+results/
+exp/
+runs/
+checkpoints/
+weights/
+models/
+*.pth
+*.ckpt
+*.pt
+*.bin
+*.npy
+*.npz
+*.ply
+*.obj
+
+# Build
+build/
+dist/
+*.egg
+*.tar.gz
+*.whl
+
+# IDE & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Git
+.git/
+
+# Gaussian Splatting specific (adjust as needed)
+images/        # 如果原始图片很大，建议不提交
+colmap/        # COLMAP 中间文件
+original_ply/  # 原始点云文件
